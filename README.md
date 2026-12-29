@@ -1,0 +1,67 @@
+<p align="center"><img src="nahledy/ikona.png" width="82" alt=""></p>
+<h1 align="center">Sosáč Player</h1>
+<p align="center">
+  Neoficiální přehrávač pro Sosáč a Streamuj.tv na počítači, telefonu i televizi.<br>
+  Začněte sledovat na telefonu a pokračujte na TV od stejného místa.
+</p>
+<p align="center">
+  <a href="https://github.com/Hradlo/SosacPlayer-Public/releases/latest"><strong>Stáhnout nejnovější verzi</strong></a>
+  &nbsp; · &nbsp; <a href="#samsung-smart-tv">Instalace na Samsung TV</a>
+  &nbsp; · &nbsp; <a href="https://github.com/Hradlo/SosacPlayer-Public/issues">Nahlásit problém</a>
+</p>
+
+![Domovská obrazovka s filmovým tipem a vlastním seznamem na televizi](nahledy/tv.jpg)
+
+## Stažení
+
+Přehrávač je zdarma. Potřebujete internet a vlastní účty [Sosáč](https://tv.sosac.tv/cs/registration) a [Streamuj.tv](https://www.streamuj.tv/signup). Přehrávání celých videí závisí na vašem přístupu ke službě Streamuj.tv. Aplikace neobsahuje filmy, seriály ani předplatné.
+
+| Zařízení | Požadavky | Nejnovější verze |
+| --- | --- | --- |
+| Windows | Windows 10 nebo 11, x64 | [Instalátor EXE](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Setup.exe) |
+| Mac | macOS 13 nebo novější, Apple Silicon | [Aplikace ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Mac-arm64.zip) |
+| Telefon a tablet | Android 8+, aktuální WebView | [Mobilní APK](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer.apk) |
+| Android TV a Google TV | Android 8+, aktuální WebView | [Televizní APK](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-TV.apk) |
+| Samsung Smart TV | Tizen 4.0 a vyšší | [Tizen ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.zip) |
+
+Na Macu rozbalte ZIP a přesuňte **Sosac Player** do Aplikací. Na Androidu otevřete odpovídající APK a potvrďte instalaci. Windows může upozornit na neznámého vydavatele. Aplikace pro Mac má místní podpis bez notarizace, Windows EXE nemá podpis Authenticode. Kontrolní součty SHA-256 najdete u [vydání](https://github.com/Hradlo/SosacPlayer-Public/releases/latest).
+
+## Samsung Smart TV
+
+1. Do počítače stáhněte [Sosáč TV Installer pro Windows nebo Mac](https://github.com/Hradlo/SosacTVInstaller-Public#readme) a [Tizen ZIP s přehrávačem](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.zip). **ZIP s přehrávačem nerozbalujte.**
+2. Připojte počítač a TV ke stejné síti. V nabídce **Aplikace** na TV zadejte `12345`, zapněte **Developer Mode**, zadejte IP adresu počítače a restartujte TV.
+3. V instalátoru vyhledejte TV, vyberte stažený ZIP a zvolte **Podepsat a nainstalovat**. Při první instalaci se v prohlížeči přihlaste k Samsung Developers.
+4. Pro další aktualizace zachovejte stejný počítač a podpisový profil. [Podrobný postup a řešení potíží](https://github.com/Hradlo/SosacTVInstaller-Public#instalace-a-aktualizace).
+
+Funkčnost přehrávače byla před veřejným vydáním ověřena na Tizenu **4.0, 5.5 a 6.0**. Ostatní verze a modely zatím nemáme fyzicky ověřené.
+
+## Co přehrávač umí
+
+<img src="nahledy/telefon.jpg" align="right" width="180" alt="Domovská stránka na telefonu">
+
+- **Vyhledávání:** stačí vybrat rok nebo rozmezí let, žánr a jazyk. Název můžete nechat prázdný. Na TV vyberte „Hledat / filtry“.
+- **Můj seznam:** oblíbené filmy a seriály najdete na jednom místě.
+- **Pokračování ve sledování:** pozice a oblíbené se synchronizují přes účet Sosáč. Zhlédnuté díly poznáte podle zelené fajfky.
+- **Přehrávání:** výběr zvuku, titulků a kvality podle dostupnosti videa. Další epizodu lze spustit automaticky.
+- **Ovládání na TV:** šipky, potvrzení a tlačítko Zpět. Z přehrávání se vrátíte do detailu k právě sledovanému dílu.
+
+<br clear="right">
+
+| Detail filmu | Přehled dílů seriálu |
+| --- | --- |
+| ![Detail filmu](nahledy/film.jpg) | ![Detail seriálu](nahledy/serial.jpg) |
+
+<details>
+<summary>Domovská obrazovka na počítači</summary>
+
+![Přehrávač na počítači](nahledy/domu.jpg)
+
+</details>
+
+## Aktualizace a soukromí
+
+Veřejná verze kontroluje nová vydání přímo na GitHubu, bez aktivačních kódů. Kontrolu můžete spustit také v **Nastavení**. Počítač a Android před instalací ověřují digitální podpis údajů o aktualizaci a kontrolní součet souboru. Na Macu dokončíte výměnu aplikace ručně. Samsung zobrazí dostupnou verzi, instalaci provedete z počítače.
+
+Katalog a přehrávání zajišťují externí služby. Přihlašovací údaje k těmto službám neposílejte do hlášení problémů. Na sdíleném zařízení se po použití odhlaste, zejména na TV, kde se přístup ukládá do místního úložiště aplikace.
+
+Jde o nezávislý projekt. Používejte jej pouze pro obsah, ke kterému máte oprávněný přístup. Tento repozitář slouží k distribuci přehrávače a k hlášení problémů. [Zdrojový kód instalátoru pro Samsung TV](https://github.com/Hradlo/SosacTVInstaller-Public) je dostupný samostatně.
