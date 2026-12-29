@@ -22,15 +22,15 @@ Přehrávač je zdarma. Potřebujete internet a vlastní účty [Sosáč](https:
 | Mac | macOS 13 nebo novější, Apple Silicon | [Aplikace ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Mac-arm64.zip) |
 | Telefon a tablet | Android 8+, aktuální WebView | [Mobilní APK](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer.apk) |
 | Android TV a Google TV | Android 8+, aktuální WebView | [Televizní APK](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-TV.apk) |
-| Samsung Smart TV | Tizen 4.0 a vyšší | [Tizen ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.zip) |
+| Samsung Smart TV | Tizen 4.0 a vyšší | [WGT](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.wgt) · [ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.zip) |
 
 Na Macu rozbalte ZIP a přesuňte **Sosac Player** do Aplikací. Na Androidu otevřete odpovídající APK a potvrďte instalaci. Windows může upozornit na neznámého vydavatele. Aplikace pro Mac má místní podpis bez notarizace, Windows EXE nemá podpis Authenticode. Kontrolní součty SHA-256 najdete u [vydání](https://github.com/Hradlo/SosacPlayer-Public/releases/latest).
 
 ## Samsung Smart TV
 
-1. Do počítače stáhněte [Sosáč TV Installer pro Windows nebo Mac](https://github.com/Hradlo/SosacTVInstaller-Public#readme) a [Tizen ZIP s přehrávačem](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.zip). **ZIP s přehrávačem nerozbalujte.**
+1. Do počítače stáhněte [Sosáč TV Installer pro Windows nebo Mac](https://github.com/Hradlo/SosacTVInstaller-Public#readme) a přehrávač jako [WGT](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.wgt) nebo [ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.zip). Stačí jeden soubor. Oba mají stejný obsah i kontrolní součet a jsou nepodepsané. **Nerozbalujte je.**
 2. Připojte počítač a TV ke stejné síti. V nabídce **Aplikace** na TV zadejte `12345`, zapněte **Developer Mode**, zadejte IP adresu počítače a restartujte TV.
-3. V instalátoru vyhledejte TV, vyberte stažený ZIP a zvolte **Podepsat a nainstalovat**. Při první instalaci se v prohlížeči přihlaste k Samsung Developers.
+3. V instalátoru vyhledejte TV, vyberte stažený WGT nebo ZIP a zvolte **Podepsat a nainstalovat**. Při první instalaci se v prohlížeči přihlaste k Samsung Developers. Instalátor balíček podepíše pro vaši TV.
 4. Pro další aktualizace zachovejte stejný počítač a podpisový profil. [Podrobný postup a řešení potíží](https://github.com/Hradlo/SosacTVInstaller-Public#instalace-a-aktualizace).
 
 Funkčnost přehrávače byla před veřejným vydáním ověřena na Tizenu **4.0, 5.5 a 6.0**. Ostatní verze a modely zatím nemáme fyzicky ověřené.
