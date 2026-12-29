@@ -6,6 +6,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/Hradlo/SosacPlayer-Public/releases/latest"><strong>Stáhnout nejnovější verzi</strong></a>
+  &nbsp; · &nbsp; <a href="#linux">Spuštění na Linuxu</a>
   &nbsp; · &nbsp; <a href="#samsung-smart-tv">Instalace na Samsung TV</a>
   &nbsp; · &nbsp; <a href="https://github.com/Hradlo/SosacPlayer-Public/issues">Nahlásit problém</a>
 </p>
@@ -20,11 +21,23 @@ Přehrávač je zdarma. Potřebujete internet a vlastní účty [Sosáč](https:
 | --- | --- | --- |
 | Windows | Windows 10 nebo 11, x64 | [Instalátor EXE](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Setup.exe) |
 | Mac | macOS 13 nebo novější, Apple Silicon | [Aplikace ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Mac-arm64.zip) |
+| Linux | x86‑64 (Intel nebo AMD) | [AppImage](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Linux-x86_64.AppImage) · [Návod](#linux) |
 | Telefon a tablet | Android 8+, aktuální WebView | [Mobilní APK](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer.apk) |
 | Android TV a Google TV | Android 8+, aktuální WebView | [Televizní APK](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-TV.apk) |
 | Samsung Smart TV | Tizen 4.0 a vyšší | [WGT](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.wgt) · [ZIP](https://github.com/Hradlo/SosacPlayer-Public/releases/latest/download/SosacPlayer-Tizen.zip) |
 
 Na Macu rozbalte ZIP a přesuňte **Sosac Player** do Aplikací. Na Androidu otevřete odpovídající APK a potvrďte instalaci. Windows může upozornit na neznámého vydavatele. Aplikace pro Mac má místní podpis bez notarizace, Windows EXE nemá podpis Authenticode. Kontrolní součty SHA-256 najdete u [vydání](https://github.com/Hradlo/SosacPlayer-Public/releases/latest).
+
+## Linux
+
+Stáhněte soubor **AppImage**. Ve vlastnostech souboru povolte spuštění jako programu a otevřete ho dvojklikem. Případně ve složce se staženým souborem spusťte:
+
+```sh
+chmod +x SosacPlayer-Linux-x86_64.AppImage
+./SosacPlayer-Linux-x86_64.AppImage
+```
+
+Na Ubuntu 24.04 jsme automaticky ověřili spuštění aplikace, kontrolu aktualizací a přehrání testovacího videa H.264. Pokud narazíte na problém, do [hlášení](https://github.com/Hradlo/SosacPlayer-Public/issues) přidejte název a verzi distribuce a případnou chybovou zprávu.
 
 ## Samsung Smart TV
 
@@ -60,7 +73,7 @@ Funkčnost přehrávače byla před veřejným vydáním ověřena na Tizenu **4
 
 ## Aktualizace a soukromí
 
-Veřejná verze kontroluje nová vydání přímo na GitHubu, bez aktivačních kódů. Kontrolu můžete spustit také v **Nastavení**. Počítač a Android před instalací ověřují digitální podpis údajů o aktualizaci a kontrolní součet souboru. Na Macu dokončíte výměnu aplikace ručně. Samsung zobrazí dostupnou verzi, instalaci provedete z počítače.
+Veřejná verze kontroluje nová vydání přímo na GitHubu, bez aktivačních kódů. Kontrolu můžete spustit také v **Nastavení**. Počítač a Android před instalací ověřují digitální podpis údajů o aktualizaci a kontrolní součet souboru. Na Macu a Linuxu po stažení ukončete přehrávač a nahraďte původní aplikaci rozbalenou verzí pro Mac nebo novým souborem AppImage pro Linux. Samsung zobrazí dostupnou verzi, instalaci provedete z počítače.
 
 Katalog a přehrávání zajišťují externí služby. Přihlašovací údaje k těmto službám neposílejte do hlášení problémů. Na sdíleném zařízení se po použití odhlaste, zejména na TV, kde se přístup ukládá do místního úložiště aplikace.
 
