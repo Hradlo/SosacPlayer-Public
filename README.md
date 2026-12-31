@@ -46,7 +46,7 @@ Na Ubuntu 24.04 jsme automaticky ověřili spuštění aplikace, kontrolu aktual
 3. V instalátoru vyhledejte TV, vyberte stažený WGT nebo ZIP a zvolte **Podepsat a nainstalovat**. Při první instalaci se v prohlížeči přihlaste k Samsung Developers. Instalátor balíček podepíše pro vaši TV.
 4. Pro další aktualizace zachovejte stejný počítač a podpisový profil. [Podrobný postup a řešení potíží](https://github.com/Hradlo/SosacTVInstaller-Public#instalace-a-aktualizace).
 
-Přehrávač jsme vyzkoušeli na Tizenu **4.0, 5.5, 6.0 a 9.0**. Tizen 9.0 jsme otestovali na aktualizovaném televizoru **Samsung 55″ Neo QLED QN85D** (`QE55QN85DBTXXH`).
+Přehrávač jsme vyzkoušeli na Tizenu **4.0, 5.5, 6.0 a 9.0**.
 
 ## Co přehrávač umí
 
