@@ -55,8 +55,9 @@ Přehrávač jsme vyzkoušeli na Tizenu **4.0, 5.5, 6.0 a 9.0**.
 - **Vyhledávání:** stačí vybrat rok nebo rozmezí let, žánr a jazyk. Název můžete nechat prázdný. Na TV vyberte „Hledat / filtry“.
 - **Můj seznam:** oblíbené filmy a seriály najdete na jednom místě.
 - **Pokračování ve sledování:** pozice a oblíbené se synchronizují přes účet Sosáč. Zhlédnuté díly poznáte podle zelené fajfky.
-- **Přehrávání:** výběr zvuku, titulků a kvality podle dostupnosti videa. Další epizodu lze spustit automaticky.
-- **Ovládání na TV:** šipky, potvrzení a tlačítko Zpět. Z přehrávání se vrátíte do detailu k právě sledovanému dílu.
+- **Přehrávač Kino:** časová osa, předpokládaný čas konce a tlačítko Další díl vpravo nahoře. Zvuk, titulky a kvalitu vyberete na spodní liště. Na počítači a telefonu můžete při stahování videa zvolit kvalitu.
+- **Ovládání na TV:** OK pozastaví nebo spustí video. Šipkami vlevo a vpravo se posunete o 30 sekund. Šipkou nahoru otevřete lištu ovládání, dolů časovou osu. Z časové osy se šipkou nahoru dostanete na další díl, pokud je dostupný.
+- **Česká klávesnice na TV:** písmena s diakritikou najdete nad čísly. V Nastavení můžete místo této řady zapnout volbu **Diakritika podržením OK**.
 
 <br clear="right">
 
